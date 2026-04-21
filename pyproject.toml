@@ -1,0 +1,16 @@
+[project]
+name = "marimo-alphaxiv-competition-geomnoise"
+version = "0.1.0"
+description = "Marimo notebook submission for the marimo × alphaXiv notebook competition — geometry of noise in diffusion models."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "marimo>=0.23.1",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.4",
+    "torch>=2.11.0",
+    # Used by the offline MNIST training script (scripts/geometry_of_noise/train_mnist.py).
+    # Notebook's CPU execution path only loads and samples — doesn't need torchvision/tqdm.
+    "torchvision>=0.26.0",
+    "tqdm>=4.67.3",
+]
